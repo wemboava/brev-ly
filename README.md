@@ -2,7 +2,7 @@
 
 Encurtador de links full-stack com contagem de acessos em tempo real, paginação infinita e exportação em CSV.
 
-![Preview do Brev.ly](./web/public/preview.png)
+<img width="1916" height="908" alt="image" src="https://github.com/user-attachments/assets/d175a7a3-404f-4140-b44f-f457fc4dd608" />
 
 ## Estrutura do repositório
 
